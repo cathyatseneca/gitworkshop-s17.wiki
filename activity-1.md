@@ -17,5 +17,5 @@ This next step will initialize a git repo
 * on your mac open up the terminal program (easiest way is to hit magnifying glass on top right, type terminal)
    * if you are using a pc, open git bash
 * use ```cd``` to navigate into your gitws1 folder.
-* make sure you are there by using ```pwd``... if it doesn't end if gitws1 you aren't in the right place
+* make sure you are there by using ```pwd```... if it doesn't end if gitws1 you aren't in the right place
 * create empty repo by typing: ```git init```
