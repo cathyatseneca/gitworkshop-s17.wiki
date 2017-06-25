@@ -18,4 +18,9 @@ There are many out there.  recently git has become very popular
 * distributed (no central server)
 * fast
 
+## Github
 
+* provides infrastructure for sharing repositories user management
+* public vs private repos
+* free for open source (don't open source your homework...its against academic policy)
+* will provide free micro plan for students (get it at education.github.com)
