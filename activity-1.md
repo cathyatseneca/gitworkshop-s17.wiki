@@ -10,7 +10,7 @@ In this first activity we will learn some basic git terminology by creating repo
 
 * log into github
 * click + sign at top right and select new repo
-* choose a name for this repo  (suggestion: gitwsrepo)
+* choose a name for this repo  (suggestion: gitwsrepo1)
 * this repo can be public
   * check the the "Initialize with a README" checkbox
   * hit create button
