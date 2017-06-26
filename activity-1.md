@@ -1,12 +1,12 @@
 # Learning about git terminology through github
 
-In this first activity we will learn some basic git terminology by creating repo on github.
+In this first activity we will learn some basic git terminology by creating repo (short for repositoy) on github.
 
 ## What you will need:
 * A web browser
 * A github account
 
-## Create a new git repo
+## Create a new git repo 
 
 * log into github
 * click + sign at top right and select new repo
@@ -54,7 +54,7 @@ LMNOP
 * click on the file in code tab
 * click the history button (top right)
 * notice there are two commits each has a 7 digit hex code associated.
-* each hex code is a unique representation of a particular commit
+* This 7 digit hexcode is actually the beginning of a much longer hex code that uniquely identifies each commit.  These are hash codes.
 * notice you can look at the state of each file in each commit
 * notice you can see what was changed from the previous commit in the history
 * ```+``` and green indicate additions
@@ -110,7 +110,7 @@ TUV
 Next time won't you sing with me
 ```
 to the last line
-* In the **alpha2** version commit (after the line ```QRS```:
+* In the **alpha2** version commit (after the line ```QRS```):
 ```
 WX
 ```
@@ -120,3 +120,29 @@ WX
 * Essentially this is github saying that it knows how to put together master and alpha1.  It can figure this out on its own.  However not master and alpha2 that it needs help with.
 * Create a pull request to master from alpha1
 * Create a pull request to master from alpha2 (yes even though it can't be done automatically)
+* Lets merge in the easy one first, go to the pull request that can be automatically merged and merge it.
+* In the other pull request hit the ```Resolve conflict``` button
+* When you do this, you will open an editor that has what you wrote plus a number of conflict markers like the following:
+```<<<<<<< alpha2````
+* These conflict markers mark the places where git got confused.  It basically can't figure out what do...
+  * do you want to keep the version in alpha2 and erase version in master?
+  * do you want to keep the version in master and erase version in alph2?  
+  * do you want to keep both?
+  * do you want to switch the order?
+* Your job is to figure out which parts of each version you keep and the ordering of the text.
+* Edit the file so that it is correct and remove all the lines containing the conflict markers.  Hit mark as resolved button
+* hit the commit merge button
+* finish the pull request now that it can be automatically merged
+
+## Summary
+
+Here are the ideas and terms we looked at:
+
+* repository
+* branch
+* merge
+* commit
+* conflict
+* pull request
+* history
+* uniquely identifying hash codes
