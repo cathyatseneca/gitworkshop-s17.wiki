@@ -30,9 +30,22 @@ Once you have a repo in github, there are a number of things that come with the 
 ## Add a file
 * Make sure you are in the code tab
 * Hit the new file button
+* give the file a name (suggestion: stars.txt)
 * Edit the file by adding the following to it:
 ```
 twinkle twinkle little star
 how I wonder what you are
 like a diamond in the sky
 ```
+* hit the commit new file button (keep the default Commit directly to the master branch setting in the radio buttons)
+
+This file is now known to git.  git is storing a version of this file
+
+## Modify the file
+* click link for the file you created in the last step 
+* hit the pencil icon in top right to edit the file
+* insert the following line after "how I wonder what you are"
+```
+up upon the world so high
+```
+* then click commit changes button
