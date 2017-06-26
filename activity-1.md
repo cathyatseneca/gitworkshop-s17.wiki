@@ -70,5 +70,26 @@ LMNOP
 * To create a branch inside github click the dropdown and type a name for your new branch (suggest: alphabet1)
 * You can click between the two branches by using the dropdown button
 * Make sure you are on your new branch (ie NOT master)
-* Edit the file by committing: 
+* Edit the file by typing: 
 ```Now I know my ABC's``` to the bottom of the file
+* Commit this file (the default setting should be committing file to new branch
+
+## Look at the history
+* At this point take a quick look at the history
+* in the master branch there will be one commit less than the other branch
+
+## Look at Network graph
+* In the insight tab, click graphs
+* choose network graph
+* The network graph is a visual representation of your branches
+
+## Merge, Compare and pull request
+* Go back into your code tab
+* At this point you should have a bar with a green button at top that says "compare and pull request"
+* This is because github realizes you have something in a branch that is different from master and is asking if you want to create a request to review and and accept the changes
+* Hit this button
+* Now, this button does not actually merge the files into master...it creates a pull request.  In otherwords it creates a request to ask if you want to merge it back together.
+* In the pull request tab, you will now see merge pull request button
+* Click this button to pull the changes in your second branch back to master
+** Confirm the merge
+** DO NOT DELETE THE BRANCH
