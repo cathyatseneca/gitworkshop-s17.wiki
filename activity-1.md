@@ -1,21 +1,38 @@
-# Making a Repo
+# Learning about git terminology through github
 
-In this first activity you will use git to put some text into a local git repo.
+In this first activity we will learn some basic git terminology by creating repo on github.
 
 ## What you will need:
-* a text editor like atom (vi or pico is just fine too!... anything you can use to type in a few lines of text)
-* git bash or terminal on mac.  Any place where you can get a command prompt that will allow you to use git commands
+* A web browser
+* A github account
 
-## Steps
+## Create a new git repo
 
-### Make a folder
-Create a folder named gitws1, everything within this folder will be put into revision control
-  * create an empty folder named gitws1
+* log into github
+* click + sign at top right and select new repo
+* choose a name for this repo  (suggestion: gitwsrepo)
+* this repo can be public
+* check the the "Initialize with a README" checkbox
+* hit create button
 
-### Initialize Git Repo
-This next step will initialize a git repo
-* on your mac open up the terminal program (easiest way is to hit magnifying glass on top right, type terminal)
-   * if you are using a pc, open git bash
-* use ```cd``` to navigate into your gitws1 folder.
-* make sure you are there by using ```pwd```... if it doesn't end if gitws1 you aren't in the right place
-* create empty repo by typing: ```git init```
+## What you get with each repo
+
+Once you have a repo in github, there are a number of things that come with the repo.  Notice the row of tabs at the top of the screen.  The first tab name code is essentially every file your repo tracks.  Currently there is a single README.md file.  The other tabs are:
+
+* issues
+* pull requests
+* project
+* wiki
+* insights
+
+(these have changed over time and may change again in future).  A repo in other words can help you organize a project, provide space for feedback, documentation, and some basic analytics.  For this first activity we will use only the code tab
+
+## Add a file
+* Make sure you are in the code tab
+* Hit the new file button
+* Edit the file by adding the following to it:
+```
+twinkle twinkle little star
+how I wonder what you are
+like a diamond in the sky
+```
