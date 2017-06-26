@@ -61,3 +61,10 @@ like a diamond in the sky
 ```
 
 #### Person2's song
+```
+then came the sun that dried up all the rain
+```
+#### Person3's song
+```
+the wheels on the bus go round and round
+```
