@@ -1,47 +1,41 @@
 This activity will essentially look at how we did everything we did in activity 1 via the github interface using git commands locally.  When we write code we aren't going to do this inside the github editor... it doesn't suit our needs. Thus, it is essential that we understand how the same ideas we looked at (repo creation, commits, branch, merge etc.) can be applied to a repo we create locally. 
 
-# Learning about git terminology through github
-
-In this first activity we will learn some basic git terminology by creating repo (short for repositoy) on github.
-
 ## What you will need:
-* A web browser
-* A github account
+* A text editor (atom on the macs is a good one)
+* A terminal (on the macs, use magnifying glass at top right of menu and type terminal)
+* if you are using your own machine, you want git bash and some text editor
 
 ## Create a new git repo 
 
-* log into github
-* click + sign at top right and select new repo
-* choose a name for this repo  (suggestion: gitwsrepo1)
-* this repo can be public
-  * check the the "Initialize with a README" checkbox
-  * hit create button
+* Make a folder (put it in a place you can easily cd into from the terminal)
+* Open the terminal and cd your way into that folder
+* Put the folder under revision control by using the command:
+```git init```
+* Execute the command:
+```ls -a```
+* Notice you now have a ```.git``` hidden folder.  This folder is our repository... our data base. DO NOT modify the contents of your .git folder, ignore the fact that it is there
+* Type the command:
+```git status```
+and you shuld see:
+```
+On branch master
 
-## What you get with each repo
+Initial commit
 
-Once you have a repo in github, there are a number of things that come with the repo.  Notice the row of tabs at the top of the screen.  The first tab name code is essentially every file your repo tracks.  Currently there is a single README.md file.  The other tabs are:
-
-* issues
-* pull requests
-* project
-* wiki
-* insights
-
-(these have changed over time and may change again in future).  A repo in other words can help you organize a project, provide space for feedback, documentation, and some basic analytics.  For this first activity we will use only the code tab
+nothing to commit (create/copy files and use "git add" to track)
+```
 
 ## Commiting a new file
-* Make sure you are in the code tab
-* Hit the new file button
-* give the file a name (suggestion: alphabet.txt)
-* Edit the file by adding the following to it:
+* Using your text editor create a file containing
 ```
 ABCDEFG
 HIJK
 QRS
 ```
-* hit the commit new file button (keep the default Commit directly to the master branch setting in the radio buttons)
+* save it into the folder you made
+* type the command:
+```git status```
 
-This file is now known to git.  git is storing a version of this file
 
 ## Modify the file
 * click link for the file you created in the last step 
