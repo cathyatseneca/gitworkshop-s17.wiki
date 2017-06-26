@@ -30,12 +30,12 @@ Once you have a repo in github, there are a number of things that come with the 
 ## Commiting a new file
 * Make sure you are in the code tab
 * Hit the new file button
-* give the file a name (suggestion: stars.txt)
+* give the file a name (suggestion: alphabet.txt)
 * Edit the file by adding the following to it:
 ```
-twinkle twinkle little star
-how I wonder what you are
-like a diamond in the sky
+ABCDEFG
+HIJK
+QRS
 ```
 * hit the commit new file button (keep the default Commit directly to the master branch setting in the radio buttons)
 
@@ -44,9 +44,9 @@ This file is now known to git.  git is storing a version of this file
 ## Modify the file
 * click link for the file you created in the last step 
 * hit the pencil icon in top right to edit the file
-* insert the following line after "how I wonder what you are"
+* insert the following line after "HIJK"
 ```
-up upon the world so high
+LMNOP
 ```
 * then click commit changes button
 
@@ -59,3 +59,15 @@ up upon the world so high
 * notice you can see what was changed from the previous commit in the history
 * ```+``` and green indicate additions
 * ```-``` and pink indicate deletions
+
+## Branches
+* A key idea that makes git unique is the ease with which you can make and merge branches
+* A branch is made when you want to add something but you aren't totally sure if you want to keep it
+* By default when you create a repo in git, you create a branch named master
+** You do not have to keep this branch name...there isn't anything special about it
+* notice at the top left there is a dropdown with the word ```master``` in it.  This is the branch you are looking at.
+* more accurately it is the most recent commit within that particular branch
+* To create a branch inside github click the dropdown and type a name for your new branch (suggest: alphabet1)
+* You can click between the two branches by using the dropdown button
+* Make sure you are on your new branch (ie NOT master)
+* Edit the file by adding: ```Now I know my ABC's```
