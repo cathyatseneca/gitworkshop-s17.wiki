@@ -110,14 +110,13 @@ TUV
 Next time won't you sing with me
 ```
 to the last line
-* In the **alpha2** version commit:
+* In the **alpha2** version commit (after the line ```QRS```:
 ```
 WX
 ```
 * Now lets go to the pull request tab and start a new pull request
 * Use master as the base
 * for compare switch between your two branches.... you will notice that alpha1 is followed by green checkmark and the text ```able to merge```.  If you switch to alpha2 it is followed by red X and the text ```can't automatically merge```
-* Essentially this is github saying that it knows how to put together master and alpha1.  It can figure this out on its own
-* however not master and alpha2 that it needs help with.
+* Essentially this is github saying that it knows how to put together master and alpha1.  It can figure this out on its own.  However not master and alpha2 that it needs help with.
 * Create a pull request to master from alpha1
 * Create a pull request to master from alpha2 (yes even though it can't be done automatically)
