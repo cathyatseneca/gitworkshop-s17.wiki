@@ -13,7 +13,7 @@ This activity will essentially look at how we did everything we did in activity 
 ```git init```
 * Execute the command:
 ```ls -a```
-* Notice you now have a ```.git``` hidden folder.  This folder is our repository... our data base. DO NOT modify the contents of your .git folder, ignore the fact that it is there
+* Notice you now have a  **.git** hidden folder.  This folder is our repository... our data base. DO NOT modify the contents of your .git folder, ignore the fact that it is there
 * Type the command:
 ```git status```
 and you shuld see:
