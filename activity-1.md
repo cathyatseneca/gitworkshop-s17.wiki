@@ -12,8 +12,8 @@ In this first activity we will learn some basic git terminology by creating repo
 * click + sign at top right and select new repo
 * choose a name for this repo  (suggestion: gitwsrepo)
 * this repo can be public
-* check the the "Initialize with a README" checkbox
-* hit create button
+  * check the the "Initialize with a README" checkbox
+  * hit create button
 
 ## What you get with each repo
 
