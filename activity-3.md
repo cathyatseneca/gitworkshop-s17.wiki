@@ -1,3 +1,9 @@
-## Working together!
+## Hosting a Repo on Github
 
-For this next activity you will need to have a group of at least 2 and no more than 3.  In this workshop we will look at how a group can work together using git and github.
+In activity one you learned how to create a repo on github and add a file
+In this activity you will learn how to put an existing repo into github, modify a file, and make changes
+
+## Making a new repo (with an existing repo)
+* Go through the make a new repo process but this time DO NOT check the initialize with readme file
+* Click the button that says https at the top (ssh can be used but there is significant setup to be done so just use https)
+* follow the instructions on pushing an existing repo into github with the repo you created in activity 2
