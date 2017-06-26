@@ -139,9 +139,9 @@ WX
 Here are the ideas and terms we looked at:
 
 * repository
+* commit
 * branch
 * merge
-* commit
 * conflict
 * pull request
 * history
