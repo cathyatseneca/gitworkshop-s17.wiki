@@ -17,6 +17,7 @@ There are many out there.  recently git has become very popular
 
 * distributed (no central server)
 * fast
+* think of it as version file system
 
 
 ## Github
