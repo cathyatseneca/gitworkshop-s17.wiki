@@ -67,7 +67,7 @@ LMNOP
 ** You do not have to keep this branch name...there isn't anything special about it
 * notice at the top left there is a dropdown with the word ```master``` in it.  This is the branch you are looking at.
 * more accurately it is the most recent commit within that particular branch
-* To create a branch inside github click the dropdown and type a name for your new branch (suggest: alphabet1)
+* To create a branch inside github click the dropdown and type a name for your new branch (suggest: alpha1)
 * You can click between the two branches by using the dropdown button
 * Make sure you are on your new branch (ie NOT master)
 * Edit the file by typing: 
@@ -89,7 +89,35 @@ LMNOP
 * This is because github realizes you have something in a branch that is different from master and is asking if you want to create a request to review and and accept the changes
 * Hit this button
 * Now, this button does not actually merge the files into master...it creates a pull request.  In otherwords it creates a request to ask if you want to merge it back together.
+  * You can also make your own pull request even without that button, just go to pull request tab and hit new pull request
+  * Notice the two buttons at the top.  One is labelled base.  The other compare.
+  * Base is where you want the changes to go...which branch do you merge to
+  * Compare is the changes you want to pull into the Base ... which  branchdo the changes come from
 * In the pull request tab, you will now see merge pull request button
 * Click this button to pull the changes in your second branch back to master
   * Confirm the merge
   * DO NOT DELETE THE BRANCH
+
+## More branching and merging
+* Be in the master branch
+* Create a third branch (suggest: alpha2)
+* In the **master** version commit (after the line ```QRS```:
+```
+TUV
+```
+* In the **alpha1** version commit:
+```
+Next time won't you sing with me
+```
+to the last line
+* In the **alpha2** version commit:
+```
+WX
+```
+* Now lets go to the pull request tab and start a new pull request
+* Use master as the base
+* for compare switch between your two branches.... you will notice that alpha1 is followed by green checkmark and the text ```able to merge```.  If you switch to alpha2 it is followed by red X and the text ```can't automatically merge```
+* Essentially this is github saying that it knows how to put together master and alpha1.  It can figure this out on its own
+* however not master and alpha2 that it needs help with.
+* Create a pull request to master from alpha1
+* Create a pull request to master from alpha2 (yes even though it can't be done automatically)
