@@ -98,7 +98,7 @@ LMNOP
   * Confirm the merge
   * DO NOT DELETE THE BRANCH
 
-## More branching and merging
+## Branching, merging, and conflicts
 * Be in the master branch
 * Create a third branch (suggest: alpha2)
 * In the **master** version commit (after the line ```QRS```:
