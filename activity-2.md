@@ -49,6 +49,13 @@ Untracked files:
 nothing added to commit but untracked files present (use "git add" to track)
 
 ```
+* The above means that git is aware that you have an alphabet.txt file in your folder but that the file is not being tracked at all by the git database.
+* To put into the database (ie into version control) you need to execute two commands:
+```
+git add alphabet.txt
+git commit -m "some commit message"
+```
+
 
 ## Modify the file
 * edit your file by
