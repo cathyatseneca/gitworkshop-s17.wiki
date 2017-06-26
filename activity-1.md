@@ -27,7 +27,7 @@ Once you have a repo in github, there are a number of things that come with the 
 
 (these have changed over time and may change again in future).  A repo in other words can help you organize a project, provide space for feedback, documentation, and some basic analytics.  For this first activity we will use only the code tab
 
-## Add a file
+## Commiting a new file
 * Make sure you are in the code tab
 * Hit the new file button
 * give the file a name (suggestion: stars.txt)
@@ -49,3 +49,11 @@ This file is now known to git.  git is storing a version of this file
 up upon the world so high
 ```
 * then click commit changes button
+
+## Lets look at the history
+* click on the file in code tab
+* click the history button (top right)
+* notice there are two commits each has a 7 digit hex code associated.
+* each hex code is a unique representation of a particular commit
+* notice you can look at the state of each file in each commit
+* notice you can see what was changed from the previous commit in the history
