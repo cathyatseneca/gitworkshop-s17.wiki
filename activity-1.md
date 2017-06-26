@@ -71,4 +71,4 @@ LMNOP
 * You can click between the two branches by using the dropdown button
 * Make sure you are on your new branch (ie NOT master)
 * Edit the file by adding: 
-** ```Now I know my ABC's``` to the bottom of the file
+```Now I know my ABC's``` to the bottom of the file
