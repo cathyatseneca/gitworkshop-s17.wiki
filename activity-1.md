@@ -70,5 +70,5 @@ LMNOP
 * To create a branch inside github click the dropdown and type a name for your new branch (suggest: alphabet1)
 * You can click between the two branches by using the dropdown button
 * Make sure you are on your new branch (ie NOT master)
-* Edit the file by adding: 
+* Edit the file by committing: 
 ```Now I know my ABC's``` to the bottom of the file
