@@ -37,13 +37,22 @@ round and round
 round and round
 ```
 ## Submit an issue
-One feature in github is the issue tracker.  An issue tracker is a system that allows someone to submit a ticket about a problem or feature request.
+One feature in github is the issue tracker.  An issue tracker is a system that allows someone to submit a ticket about a problem or feature request.  Submit the following issues (separately)
+* First letter should be capitalized in each line
 * Submit an issue into your partner's issue tracker to request the 4th line of the song
 
+For teams with 2 people, just submit to each other's issue trackers
+For teams with 3 people
+person1 submits to person2's repo
+person2 submits to person3's repo
+person3 submits to person1's repo
+
+
+ 
 ## Forking a repo
 In github you can create a fork of someone else's repo.  This essentially mean you are making a duplicate of someone else's repo into your own account.
 
-* go to your partner's repo and make a fork of it into your own account (three person teams: person1 fork person2's repo, person2 fork person3's repo and person3 forks person1's repo)
+* Fork the repo you submitted issues to
 * clone your fork of the repo locally
   * go into a folder that isn't under revision control (for example the Desktop)
     * this step is important, do not put repos into each other!
