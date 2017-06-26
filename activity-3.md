@@ -1,9 +1,63 @@
-## Hosting a Repo on Github
+## Working Together Via Github
 
-In activity one you learned how to create a repo on github and add a file
-In this activity you will learn how to put an existing repo into github, modify a file, and make changes
+* This is a group activity.  Please organize into pairs.  If there is an odd person, one group may have 3 people.
+* (designate one person to be person1, person2, (and person 3 if you have 3 in your team) in the instructions below)
 
 ## Making a new repo (with an existing repo)
-* Go through the make a new repo process but this time DO NOT check the initialize with readme file
-* Click the button that says https at the top (ssh can be used but there is significant setup to be done so just use https)
-* follow the instructions on pushing an existing repo into github with the repo you created in activity 2
+
+* Each member of each team should create a new repo locally.  
+  * To avoid naming conflicts later, make sure you are all using a different folder name. 
+* In this new repo each member will create a text file.  
+* Place the text below into a file (depending on who you are). 
+* add and commit the file to your master branch
+* Go to github.com and create a new repo but **DO NOT** make initialize with a readme
+* This will provide a page that will give you instructions on how to either create a repo or put an existing repo into github.
+* Click the https button in the first box
+* follow the instructions on how to push an existing repo into github but executing the commands shown
+
+### Text to be placed:
+#### Person1
+```
+twinkle twinkle little star
+how I wonder what you are
+up upon the word so high
+```
+
+#### Person2
+```
+the itsy bitsy spider
+crawled up the waterspout
+down came the rain to wash the spider out
+```
+
+#### Person3
+```
+the wheels on the bus go round and round
+round and round
+round and round
+```
+## Submit an issue
+One feature in github is the issue tracker.  An issue tracker is a system that allows someone to submit a ticket about a problem or feature request.
+* Submit an issue into your partner's issue tracker to request the 4th line of the song
+
+## Forking a repo
+In github you can create a fork of someone else's repo.  This essentially mean you are making a duplicate of someone else's repo into your own account.
+
+* go to your partner's repo and make a fork of it into your own account (three person teams: person1 fork person2's repo, person2 fork person3's repo and person3 forks person1's repo)
+* clone your fork of the repo locally
+  * go into a folder that isn't under revision control (for example the Desktop)
+    * this step is important, do not put repos into each other!
+  * type: ```git clone <your forked repo's url>```
+    * the forked repo's url can be found by copying it from the clone or download button in the repo
+* create a branch named after the issue number (iss14 for example) to add a 4th line into the song for your partner's repo (ie you are trying to solve the problem in your partner's song, not your own, so it has to match their issue number)
+* checkout that branch
+* fix the song by adding the fourth line of the song:
+
+### Fourth line:
+
+#### Person1's song
+```
+like a diamond in the sky
+```
+
+#### Person2's song
