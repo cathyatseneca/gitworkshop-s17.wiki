@@ -57,5 +57,5 @@ up upon the world so high
 * each hex code is a unique representation of a particular commit
 * notice you can look at the state of each file in each commit
 * notice you can see what was changed from the previous commit in the history
-* ```+``` and green are additions
-* ```-``` and pink are deletions
+* ```+``` and green indicate additions
+* ```-``` and pink indicate deletions
