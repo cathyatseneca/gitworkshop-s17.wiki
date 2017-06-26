@@ -18,6 +18,7 @@ There are many out there.  recently git has become very popular
 * distributed (no central server)
 * fast
 
+
 ## Github
 
 * provides infrastructure for sharing repositories user management
