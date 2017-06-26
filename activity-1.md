@@ -91,5 +91,5 @@ LMNOP
 * Now, this button does not actually merge the files into master...it creates a pull request.  In otherwords it creates a request to ask if you want to merge it back together.
 * In the pull request tab, you will now see merge pull request button
 * Click this button to pull the changes in your second branch back to master
-**  Confirm the merge
-**  DO NOT DELETE THE BRANCH
+ ** Confirm the merge
+ ** DO NOT DELETE THE BRANCH
