@@ -35,17 +35,29 @@ QRS
 * save it into the folder you made
 * type the command:
 ```git status```
+  * and you should see:
+```
+On branch master
 
+Initial commit
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+	alphabet.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+```
 
 ## Modify the file
-* click link for the file you created in the last step 
-* hit the pencil icon in top right to edit the file
+* edit your file by
 * insert the following line after "HIJK"
 ```
 LMNOP
 ```
-* then click commit changes button
-
+* save the file
+* type git status
 ## Lets look at the history
 * click on the file in code tab
 * click the history button (top right)
