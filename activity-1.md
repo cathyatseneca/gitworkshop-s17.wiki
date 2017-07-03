@@ -123,7 +123,7 @@ WX
 * Lets merge in the easy one first, go to the pull request that can be automatically merged and merge it.
 * In the other pull request hit the ```Resolve conflict``` button
 * When you do this, you will open an editor that has what you wrote plus a number of conflict markers like the following:
-```<<<<<<< alpha2````
+```<<<<<<< alpha2```
 * These conflict markers mark the places where git got confused.  It basically can't figure out what do...
   * do you want to keep the version in alpha2 and erase version in master?
   * do you want to keep the version in master and erase version in alph2?  
