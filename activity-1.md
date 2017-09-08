@@ -25,7 +25,7 @@ Once you have a repo in github, there are a number of things that come with the 
 * wiki
 * insights
 
-(these have changed over time and may change again in future).  A repo in other words can help you organize a project, provide space for feedback, documentation, and some basic analytics.  For this first activity we will use only the code tab
+(these have changed over time and may change again in future).  A repo in other words can help you organize a project, provide space for feedback, documentation, and some basic analytics.  For this first activity we will mostly just be using  the code tab
 
 ## Commiting a new file
 * Make sure you are in the code tab
