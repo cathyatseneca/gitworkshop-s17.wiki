@@ -1,9 +1,9 @@
 This activity will essentially look at how we did everything we did in activity 1 via the github interface using git commands locally.  When we write code we aren't going to do this inside the github editor... it doesn't suit our needs. Thus, it is essential that we understand how the same ideas we looked at (repo creation, commits, branch, merge etc.) can be applied to a repo we create locally. 
 
 ## What you will need:
-* A text editor (atom on the macs is a good one)
-* A terminal (on the macs, use magnifying glass at top right of menu and type terminal)
-* if you are using your own machine, you want git bash and some text editor
+* A text editor (atom on the macs is a good one).  You can use any plain text editor you want
+* A terminal (on the macs, use magnifying glass at top right of menu and type terminal).  
+* if you are using your own machine, you want git bash and some text editor.  You can get git here: [https://git-scm.com/downloads](https://git-scm.com/downloads)
 
 ## Create a new git repo 
 
